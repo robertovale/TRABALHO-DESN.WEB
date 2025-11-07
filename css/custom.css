@@ -84,3 +84,148 @@ body.modo-escuro #sair:hover {
 nav, .card, a.btn, button.btn {
     transition: all 0.3s ease;
 }
+
+
+/* ====== MODO ESCURO PARA TABELAS ====== */
+body.modo-escuro .table {
+    background: #1a2332;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border: 1px solid #2a3848;
+}
+
+body.modo-escuro .table thead {
+    background: linear-gradient(135deg, #34495e, #2c3e50);
+    border-bottom: 2px solid #3498db;
+}
+
+body.modo-escuro .table thead th {
+    color: #e9ecef;
+    background: transparent;
+    border-bottom: 2px solid #5ca5e0;
+}
+
+body.modo-escuro .table tbody {
+    background-color: #1a2332;
+    color: #e9ecef;
+}
+
+body.modo-escuro .table tbody tr {
+    border-left: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+body.modo-escuro .table tbody tr:hover {
+    background-color: #243147;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    border-left: 3px solid #5ca5e0;
+}
+
+body.modo-escuro .table tbody td {
+    border-bottom: 1px solid #2a3848;
+    color: #e9ecef;
+    background-color: transparent;
+}
+
+body.modo-escuro .table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Estilo para tabelas com classe table-striped no modo escuro */
+body.modo-escuro .table.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #1e2939;
+}
+
+body.modo-escuro .table.table-striped tbody tr:nth-of-type(even) {
+    background-color: #1a2332;
+}
+
+body.modo-escuro .table.table-striped tbody tr:hover {
+    background-color: #243147;
+}
+
+/* Estilo para tabelas com classe table-hover no modo escuro */
+body.modo-escuro .table.table-hover tbody tr:hover {
+    background-color: #243147;
+    color: #ffffff;
+}
+
+/* Imagens nas tabelas no modo escuro */
+body.modo-escuro .table img {
+    border: 2px solid #2a3848;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+body.modo-escuro .table tr:hover img {
+    border-color: #5ca5e0;
+    box-shadow: 0 4px 8px rgba(92, 165, 224, 0.3);
+}
+
+/* Botões nas tabelas no modo escuro */
+body.modo-escuro .table .btn-outline-warning {
+    border-color: #ffc107;
+    color: #ffc107;
+}
+
+body.modo-escuro .table .btn-outline-warning:hover {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #1a2332;
+}
+
+body.modo-escuro .table .btn-outline-danger {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+body.modo-escuro .table .btn-outline-danger:hover {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #ffffff;
+}
+
+body.modo-escuro .table .btn-outline-dark {
+    border-color: #6c757d;
+    color: #6c757d;
+}
+
+body.modo-escuro .table .btn-outline-dark:hover {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #ffffff;
+}
+
+/* Cores de texto específicas no modo escuro */
+body.modo-escuro .table .text-muted {
+    color: #a0aec0 !important;
+}
+
+body.modo-escuro .table .text-primary {
+    color: #5ca5e0 !important;
+}
+
+body.modo-escuro .table .text-success {
+    color: #68d391 !important;
+}
+
+/* Bordas e sombras refinadas */
+body.modo-escuro .table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+body.modo-escuro .table th:first-child {
+    border-top-left-radius: 0;
+}
+
+body.modo-escuro .table th:last-child {
+    border-top-right-radius: 0;
+}
+
+body.modo-escuro .table tr:last-child td:first-child {
+    border-bottom-left-radius: 8px;
+}
+
+body.modo-escuro .table tr:last-child td:last-child {
+    border-bottom-right-radius: 8px;
+}
