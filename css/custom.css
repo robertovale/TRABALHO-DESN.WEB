@@ -1,0 +1,86 @@
+html, body {
+    height: 100%;
+    background-color: #EFEFEF;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* ====== LOGO ====== */
+.login-logo, nav img {
+    max-width: 300px;
+    height: auto;
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+/* ====== COBERTURA DE VÍDEO ====== */
+.object-fit-cover {
+    object-fit: cover;
+}
+
+/* ====== MODO ESCURO PROFISSIONAL ====== */
+body.modo-escuro {
+    background-color: #19202be3; /* Preto azulado profundo */
+    color: #E6E9EE; /* Texto cinza claro e suave */
+}
+
+/* ====== NAVBAR e CARDS ====== */
+body.modo-escuro nav{
+  background-color: #283445; 
+  border-color: #384A61; 
+  color: #F0F0F0;
+}
+body.modo-escuro .card {
+    background: #1B2532;
+    border: 1px solid #2A3848;
+    box-shadow: 0 4px 12px #00000080;
+    color: #E6E9EE;
+}
+
+/* ====== TÍTULOS E TEXTO ====== */
+body.modo-escuro .text-primary {
+    color: #5ca5e0 !important; /* Azul claro elegante */
+}
+
+body.modo-escuro #frase {
+    color: #C7D3E0 !important;
+}
+
+/* ====== BOTÕES ====== */
+body.modo-escuro a.btn {
+    border-width: 1.5px;
+    border-color: #3B4C63;
+    color: #E6E9EE;
+    background-color: transparent;
+}
+
+body.modo-escuro a.btn:hover {
+    box-shadow: 0 0 8px rgba(125,196,255,0.4);
+    color: #5ca5e0;
+}
+
+/* ====== BOTÃO MUDAR TEMA ====== */
+body.modo-escuro #mudar-tema {
+    color: #FFC857;
+    border-color: #FFC857;
+}
+
+body.modo-escuro #mudar-tema:hover {
+    background-color: #FFC857;
+    color: #0E141B;
+    box-shadow: 0 0 8px #ffc85766;
+}
+
+/* ====== BOTÃO SAIR ====== */
+body.modo-escuro #sair {
+    color: #FF8080;
+    border-color: #FF8080;
+}
+
+body.modo-escuro #sair:hover {
+    background-color: #FF8080;
+    color: #0E141B;
+    box-shadow: 0 0 8px rgba(255,128,128,0.4);
+}
+
+/* ====== TRANSIÇÃO SUAVE GLOBAL ====== */
+nav, .card, a.btn, button.btn {
+    transition: all 0.3s ease;
+}

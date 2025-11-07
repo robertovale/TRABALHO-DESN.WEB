@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="container-fluid">
+
+    <nav class="row align-items-center border-bottom">
+        <div class="col my-3">
+            <img src="/img/logo.png"width="160px">  
+        </div>
+        <div class="col text-end my-3 py-3">
+            <a class="btn btn-outline-dark" href="dashboard.html">Dashboard</a>
+            <a class="btn btn-outline-dark" href="clientes.html">Clientes</a>
+            <a class="btn btn-outline-dark" href="veiculos.html">Veiculos</a>
+            <a class="btn btn-outline-dark" href="vendas.html">Vendas</a>
+            <button class="btn btn-outline-warning" id="mudar-tema">Modo Escuro</button>
+            <a class="btn btn-outline-danger" href="index.html">Sair</a>
+        </div>
+    </nav>
+
+    <section class="card card-body">
+        <div class="row">
+            <div class="col">
+                <h1>Clientes</h1>
+            </div>
+            <div class="col text-end">
+                <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#novoVeiculoForm" aria-controls="offcanvasExample">
+                    Novo Cliente
+                </button>
+            </div>
+        </div>
+
+        <table class="mt-2 table table-hover table-striped">
+            <thead class="table-dark">
+                <tr>
+                    <th>Nome</th>
+                    <th>Endereço</th>
+                    <th>CPF</th>
+                    <th>Contato</th>
+                    <th>Email</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+    <td>Maria da Silva Oliveira</td>
+    <td>Rua das Flores, 120, Aldeota, Fortaleza</td>
+    <td>123.456.789-01</td>
+    <td>(85) 98765-4321</td>
+    <td>maria.silva@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>João Pedro Albuquerque</td>
+    <td>Av. Abolição, 4500, Meireles, Fortaleza</td>
+    <td>987.654.321-09</td>
+    <td>(85) 99123-4567</td>
+    <td>joao.albuquerque@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>Ana Lúcia Gomes</td>
+    <td>Travessa Maracanaú, 33, Centro, Maracanaú</td>
+    <td>555.444.333-22</td>
+    <td>(88) 98765-1234</td>
+    <td>ana.gomes@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>Carlos Eduardo Lima</td>
+    <td>Av. Beira Mar, 1000, Mucuripe, Fortaleza</td>
+    <td>111.222.333-44</td>
+    <td>(85) 99876-0000</td>
+    <td>carlos.lima@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>Patrícia Farias Costa</td>
+    <td>Rua da Saudade, 55, Messejana, Fortaleza</td>
+    <td>777.888.999-00</td>
+    <td>(85) 98555-1111</td>
+    <td>patricia.farias@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>Roberto Mendes Sousa</td>
+    <td>Estrada do Fio, 808, Eusébio</td>
+    <td>000.111.222-33</td>
+    <td>(85) 99933-2211</td>
+    <td>roberto.sousa@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>Camila Rocha Sales</td>
+    <td>Avenida Mister Hull, 250, Padre Andrade, Fortaleza</td>
+    <td>444.555.666-77</td>
+    <td>(85) 98877-6655</td>
+    <td>camila.sales@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>Felipe Borges Neto</td>
+    <td>Rua Principal, 90, Pajuçara, Maracanaú</td>
+    <td>666.777.888-99</td>
+    <td>(88) 99777-1212</td>
+    <td>felipe.borges@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>Juliana Alves Ferreira</td>
+    <td>Rua do Comércio, 10, Centro, Caucaia</td>
+    <td>333.222.111-00</td>
+    <td>(85) 98100-2000</td>
+    <td>juliana.ferreira@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+<tr>
+    <td>Ricardo Fontenele Vasconcelos</td>
+    <td>Av. Santos Dumont, 300, Papicu, Fortaleza</td>
+    <td>222.333.444-55</td>
+    <td>(85) 99600-5000</td>
+    <td>ricardo.vasconcelos@emailficticio.com</td>
+    <td>
+        <a href="" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="" class="btn btn-sm btn-outline-danger">Excluir</a>
+    </td>
+</tr>
+
+            </tbody>
+        </table>
+    </section>
+    
+
+
+
+
+<div class="offcanvas " tabindex="-1" id="novoVeiculoForm" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasExampleLabel">Novo Cliente</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <form action="">
+        <div class="offcanvas-body">
+    <form id="form-novo-cliente">
+        <label for="nome">Nome</label>
+        <input type="text" class="form-control mb-3" id="nome" name="nome" placeholder="Nome Completo" required>
+
+        <label for="endereco">Endereço</label>
+        <input type="text" class="form-control mb-3" id="endereco" name="endereco" placeholder="Rua, Número, Bairro, Cidade" required>
+        
+        <label for="cpf">CPF</label>
+        <input type="text" class="form-control mb-3" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+        
+        <label for="contato">Contato</label>
+        <input type="text" class="form-control mb-3" id="contato" name="contato" placeholder="(85) 98765-4321">
+
+        <label for="email">Email</label>
+        <input type="email" class="form-control mb-3" id="email" name="email" placeholder="email@exemplo.com" required>
+        
+        <button type="submit" class="btn btn-primary w-100">CADASTRAR</button>
+    </form>
+</div>
+
+    </form>
+
+  </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Piada do Chuck Norris</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    img {
+      width: 100px;
+    }
+  </style>
+</head>
+<body class="container-fluid">
+
+    <nav class="row align-items-center border-bottom">
+        <div class="col my-3">
+            <img src="/img/logo.png"width="160px">  
+        </div>
+        <div class="col text-end my-3 py-3">
+            <a class="btn btn-outline-dark" href="dashboard.html">Dashboard</a>
+            <a class="btn btn-outline-dark" href="clientes.html">Clientes</a>
+            <a class="btn btn-outline-dark" href="veiculos.html">Veiculos</a>
+            <a class="btn btn-outline-dark" href="vendas.html">Vendas</a>
+            <button class="btn btn-outline-warning" id="mudar-tema">Modo Escuro</button>
+            <a class="btn btn-outline-danger" href="index.html">Sair</a>
+        </div>
+    </nav>
+
+  <img id="icon" src="" alt="Chuck Norris">
+  <h2>Piada do Chuck Norris</h2>
+  <p id="joke">Carregando piada...</p>
+
+  <script>
+    fetch("https://api.chucknorris.io/jokes/random")
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById("icon").src = data.icon_url;
+        document.getElementById("joke").textContent = data.value;
+      })
+      .catch(error => {
+        document.getElementById("joke").textContent = "Erro ao carregar piada 😅";
+        console.error(error);
+      });
+  </script>
+</body>
+</html>
