@@ -15,13 +15,9 @@ html, body {
     object-fit: cover;
 }
 
-/* ====== MODO ESCURO PROFISSIONAL ====== */
 body.modo-escuro {
-    background-color: #19202be3; /* Preto azulado profundo */
-    color: #E6E9EE; /* Texto cinza claro e suave */
+    background-color: #19202b; 
 }
-
-/* ====== NAVBAR e CARDS ====== */
 body.modo-escuro nav{
   background-color: #283445; 
   border-color: #384A61; 
